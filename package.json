@@ -1,6 +1,6 @@
 {
-  "name": "365-app-template",
-  "version": "0.1.0",
+  "name": "dd365-family-table",
+  "version": "1.0.0",
   "private": true,
   "license": "MIT",
   "packageManager": "pnpm@10.33.0",
@@ -8,15 +8,17 @@
     "node": ">=24"
   },
   "scripts": {
-    "dev": "next dev -p 3651",
-    "build": "next build",
+    "dev": "node scripts/prepare.mjs --dev && next dev -p 3651",
+    "build": "node scripts/prepare.mjs && next build",
     "start": "node scripts/start.mjs",
-    "test": "vitest run",
-    "setup:deploy": "node scripts/setup-deploy.mjs"
+    "test": "node scripts/prepare.mjs && vitest run",
+    "setup:deploy": "node scripts/setup-deploy.mjs",
+    "lesson": "node scripts/prepare.mjs"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
-      "sharp"
+      "sharp",
+      "esbuild"
     ]
   },
   "dependencies": {
@@ -24,7 +26,8 @@
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "server-only": "0.0.1"
+    "server-only": "0.0.1",
+    "qrcode-generator": "2.0.4"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "4.3.5",
@@ -33,6 +36,8 @@
     "@types/react-dom": "19.3.0",
     "tailwindcss": "4.3.5",
     "typescript": "5.9.3",
-    "vitest": "4.1.12"
+    "vitest": "4.1.12",
+    "esbuild": "0.28.2",
+    "@next/env": "16.5.3"
   }
 }
