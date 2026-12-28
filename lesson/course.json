@@ -1,0 +1,14 @@
+{
+  "views": [
+    {
+      "key": "main",
+      "entry": "room/main-boot.mjs",
+      "className": "",
+      "markup": "<div id=\"root\"></div>",
+      "styles": [
+        "jan-2027/activity.css",
+        "room/host.css"
+      ]
+    }
+  ]
+}

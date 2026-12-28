@@ -1,0 +1,44 @@
+DD365 January 2027 planning board and three working previews.
+Original code and teaching scenarios in this package are licensed under the MIT license.
+The eight sets of illustrations were generated using the built-in OpenAI ImageGen tool. Contributors allow use and adaptation with the project under MIT to the extent they hold rights. See art/README.md in the source package for the final prompts.
+DD365 029 uses original family data, rules, sample greetings and exercises. The reading guides were checked against CUHK Cantonese Grammar chapter 20, Cantonese dictionaries including Words.hk, Rime Cantonese (https://github.com/rime/rime-cantonese, CC BY 4.0 and ODbL 1.0), the Shenzhen University Putonghua test centre, Hàn Diǎn, Fuzhou University, CC-CEDICT contributors via MDBG (https://www.mdbg.net/chinese/dictionary?page=cedict, CC BY-SA 4.0), and Cambridge Dictionary. The app includes no third-party dictionary files, recordings or example sentences. The optional voice is provided by the local device.
+All supplied maps, characters and examples are fictional. The optional family studio processes personal drawings and photos on the device. Users retain their own rights in content they add. Their work is not covered by the software license. Research sources and linked third-party materials remain subject to their owners' terms. No outside model, tracking, user account or network data is required to use the previews.
+
+MIT License
+
+Copyright (c) 2026 DD365 contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Lucide
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
