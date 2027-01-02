@@ -32,5 +32,43 @@
   "screenshots": [
     "https://raw.githubusercontent.com/evoke-AI-lab/365-app-029-family-table/main/catalogue/preview.webp"
   ],
-  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-029-family-table/main/catalogue/icon.png"
+  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-029-family-table/main/catalogue/icon.png",
+  "guide": {
+    "search": {
+      "zh-HK": [
+        "親屬稱謂",
+        "家族樹",
+        "廣東話",
+        "普通話",
+        "英語",
+        "換位思考",
+        "家庭關係"
+      ],
+      "en": [
+        "kinship terms",
+        "family tree",
+        "Cantonese",
+        "Mandarin",
+        "English",
+        "perspectives",
+        "relationships"
+      ]
+    },
+    "classroom": {
+      "zh-HK": "用示例家庭安排一桌親友。請學生選定一位說話者，沿家族樹逐步說出與另一位角色的關係，再用廣東話、普通話和英語分別稱呼對方。\n\n保持座位不變，只換說話者。請學生比較兩次稱謂，指出哪一種說法要交代父系、母系或長幼。延伸活動可用虛構人物畫一棵小型家族樹。",
+      "en": "Use the example family. Pick a speaker and trace the relationship to another guest one step at a time. Name the guest in Cantonese, Mandarin and English.\n\nKeep the seats fixed and switch speakers. Compare which terms specify a side of the family or relative age. For an extension, draw a small family tree with fictional characters."
+    },
+    "faq": [
+      {
+        "question": {
+          "zh-HK": "一定要用學生自己的家庭資料嗎？",
+          "en": "Do pupils need to share their own family information?"
+        },
+        "answer": {
+          "zh-HK": "用示例或虛構角色已可完成比較。請學生以角色名稱代替真名，配合插畫練習，毋須上載家人相片或分享家庭背景。",
+          "en": "The sample family or invented characters are enough. Use character names and illustrations. No family photographs or personal histories are needed."
+        }
+      }
+    ]
+  }
 }
